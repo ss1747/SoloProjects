@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folder Browser</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Folder Browser</h1>
+            <p class="breadcrumb" id="breadcrumb">Home</p>
+        </header>
+
+        <main>
+            <div class="content-wrapper">
+                <section class="folders-section">
+                    <h2> Company Folders</h2>
+                    <div id="folders-list" class="items-list">
+                        <p class="loading">Loading folders...</p>
+                    </div>
+                </section>
+
+                <section class="files-section">
+                    <h2>Files</h2>
+                    <div id="files-list" class="items-list">
+                        <p class="loading">Loading files...</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <button id="back-btn" class="back-btn" style="display: none;">← Go Back</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
